@@ -1,0 +1,24 @@
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO Approval\SO Approval\bin\Debug\SO Approval.exe
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO Approval\SO Approval\bin\Debug\SO Approval.pdb
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO Approval\SO Approval\bin\Debug\SAPBusinessOneSDK.dll
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO Approval\SO Approval\obj\Debug\SO Approval.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO Approval\SO Approval\obj\Debug\SO Approval.csproj.CopyComplete
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO Approval\SO Approval\obj\Debug\SO Approval.exe
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO Approval\SO Approval\obj\Debug\SO Approval.pdb
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO Approval\SO Approval\obj\Debug\SO Approval.csprojAssemblyReference.cache
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV1\SO Approval\obj\Debug\SO Approval.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV1\SO Approval\obj\Debug\SO Approval.exe
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV1\SO Approval\obj\Debug\SO Approval.pdb
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV1\SO Approval\bin\Debug\SO Approval.exe
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV1\SO Approval\bin\Debug\SO Approval.pdb
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV1\SO Approval\bin\Debug\SAPBusinessOneSDK.dll
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV1\SO Approval\obj\Debug\SO Approval.csproj.CopyComplete
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV1\SO Approval\obj\Debug\SO Approval.csprojAssemblyReference.cache
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV2\SO Approval\bin\Debug\SO Approval.exe
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV2\SO Approval\bin\Debug\SO Approval.pdb
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV2\SO Approval\bin\Debug\SAPBusinessOneSDK.dll
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV2\SO Approval\obj\Debug\SO Approval.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV2\SO Approval\obj\Debug\SO Approval.csproj.CopyComplete
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV2\SO Approval\obj\Debug\SO Approval.exe
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV2\SO Approval\obj\Debug\SO Approval.pdb
+C:\Users\ASUS\OneDrive - BIZDIMENSION CO., LTD\SO ApprovalV2\SO Approval\obj\Debug\SO Approval.csprojAssemblyReference.cache
